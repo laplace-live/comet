@@ -43,7 +43,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-resizable-panels": "^4.27.2",
-    "react-virtuoso": "^4.18.25",
+    "react-virtuoso": "^4.18.26",
     "tailwind-merge": "^3.7.3",
     "update-electron-app": "^3.3.0",
     "ws": "^8.23.2",
