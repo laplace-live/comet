@@ -118,8 +118,8 @@ importers:
         specifier: ^6.3.1
         version: 6.3.1(vite@8.4.4(@types/node@24.19.5)(jiti@2.7.0)(yaml@2.9.1))
       electron:
-        specifier: 45.8.1
-        version: 45.8.1
+        specifier: 45.8.2
+        version: 45.8.2
       eslint:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.7.0)
@@ -1239,8 +1239,8 @@ packages:
     resolution: {integrity: sha512-j9ETcBGJaXxAY/b6UBpR7LZfjdU4BAO+yvr4ifqHEdyuc3UNCy91PDGkWKY5UQ4coHNYfnwFggrqD6QPeFGAlg==}
     engines: {node: '>=8.0.0'}
 
-  electron@45.8.1:
-    resolution: {integrity: sha512-3d2izUW6e6NBlGMToQLQ6PUj4/MJx2xNmxpLjIC21cLIa012dkSgjbtmBnrmASXxmxhtDdXKh2TBLUe1YX3nyA==}
+  electron@45.8.2:
+    resolution: {integrity: sha512-m8Nk0X0bvjDBzMiFaOAW55ZuL/Bd8E76RpWfKCLDnQSNck+pVjAVybLfSAd5ju6boPpZsetOKpTs/7/RND9mTQ==}
     engines: {node: '>= 22.12.0'}
     hasBin: true
 
@@ -3389,7 +3389,7 @@ snapshots:
       - supports-color
     optional: true
 
-  electron@45.8.1:
+  electron@45.8.2:
     dependencies:
       '@electron-internal/extract-zip': 1.0.11
       '@electron/get': 5.1.1
