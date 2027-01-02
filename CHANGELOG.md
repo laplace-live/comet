@@ -1,5 +1,12 @@
 # laplace-comet
 
+## 1.8.5
+
+### Patch Changes
+
+- daa3300: Update Electron to 45.8.2
+- c10e953: Update Electron to 45.8.3
+
 ## 1.8.4
 
 ### Patch Changes
